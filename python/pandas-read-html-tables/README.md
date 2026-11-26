@@ -169,7 +169,7 @@ population_file[0]
 
 ## Extracting HTML tables from URLs
 
-Pandas can directly connect to web URLs and read HTML tables. This functionality can be used for further [Python web scraping](https://oxylabs.io/blog/python-web-scraping). 
+Pandas can directly connect to web URLs and read HTML tables. This functionality can be used for further [Python web scraping](https://oxylabs.io/blog/python-web-scraping?utm_source=github&utm_medium=referral&utm_content=web-scraping-tutorials&groupid=877). 
 
 The first step is to extract the list of tables using the Pandas `read_html` function. Next, we’ll check the length of the tables returned.
 

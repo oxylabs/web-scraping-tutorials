@@ -30,7 +30,7 @@ def function_name(arguments):
     # Function body goes here.
 ```
 
-We’ll move our URL scraper into a defined function. Additionally, we will reuse the same code we used in the [“Python Web Scraping Tutorial: Step-by-Step” article](https://oxylabs.io/blog/python-web-scraping) and repurpose it to scrape full URLs.
+We’ll move our URL scraper into a defined function. Additionally, we will reuse the same code we used in the [“Python Web Scraping Tutorial: Step-by-Step” article](https://oxylabs.io/blog/python-web-scraping?utm_source=github&utm_medium=referral&utm_content=web-scraping-tutorials&groupid=877) and repurpose it to scrape full URLs.
 
 Before
 

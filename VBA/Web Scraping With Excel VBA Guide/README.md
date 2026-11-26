@@ -20,7 +20,7 @@ VBA. We’ll briefly go through the installation and preparation of the
 environment and then write a scraper using VBA macro to successfully
 fetch data from a web page into Excel.
 
-See the full [<u>blog post</u>](https://oxylabs.io/blog/web-scraping-excel-vba) for a detailed
+See the full [<u>blog post</u>](https://oxylabs.io/blog/web-scraping-excel-vba?utm_source=github&utm_medium=referral&utm_content=web-scraping-tutorials&groupid=877) for a detailed
 explanation of VBA and its use in web scraping.
 
 Before we begin, let’s make sure we’ve installed all the prerequisites

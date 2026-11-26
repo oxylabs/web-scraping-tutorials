@@ -27,7 +27,7 @@ const puppeteer = require('puppeteer');
 async function main() {
   const browser = await puppeteer.launch();
   const page = await browser.newPage();
-  await page.goto('https://oxylabs.io/');
+  await page.goto('https://oxylabs.io/?utm_source=github&utm_medium=referral&utm_content=web-scraping-tutorials&groupid=877');
   await page.screenshot({'path': 'oxylabs_js.png'})
   await browser.close();
 }
@@ -42,7 +42,7 @@ import pyppeteer
 async def main():
     browser = await pyppeteer.launch()
     page = await browser.newPage()
-    await page.goto('https://oxylabs.io/')
+    await page.goto('https://oxylabs.io/?utm_source=github&utm_medium=referral&utm_content=web-scraping-tutorials&groupid=877')
     await page.screenshot({'path': 'oxylabs_python.png'})
     await browser.close()
 asyncio.get_event_loop().run_until_complete(main())
@@ -124,7 +124,7 @@ const page = await browser.newPage();
 Now that a page or in other words, a tab, is available, any website can be loaded by simply calling the goto() function:
 
 ```javascript
-await page.goto('https://oxylabs.io/');
+await page.goto('https://oxylabs.io/?utm_source=github&utm_medium=referral&utm_content=web-scraping-tutorials&groupid=877');
 ```
 
 Once the page is loaded, the DOM elements, as well the rendered page is available. This can be verified by taking a quick screenshot:
@@ -159,7 +159,7 @@ const puppeteer = require('puppeteer');
     width: 1920,
     height: 1080,
   });
-  await page.goto('https://oxylabs.io/');
+  await page.goto('https://oxylabs.io/?utm_source=github&utm_medium=referral&utm_content=web-scraping-tutorials&groupid=877');
   await page.screenshot({path: 'oxylabs_1080.png'})
   await browser.close();
 })();

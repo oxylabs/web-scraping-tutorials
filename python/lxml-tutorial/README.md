@@ -171,7 +171,7 @@ root = etree.fromstring(xml)
 etree.dump(root)
 ```
 
-If you want to dig deeper into parsing, we have already written a tutorial on [BeautifulSoup](https://oxylabs.io/blog/beautiful-soup-parsing-tutorial), a Python package used for parsing HTML and XML documents. 
+If you want to dig deeper into parsing, we have already written a tutorial on [BeautifulSoup](https://oxylabs.io/blog/beautiful-soup-parsing-tutorial?utm_source=github&utm_medium=referral&utm_content=web-scraping-tutorials&groupid=877), a Python package used for parsing HTML and XML documents. 
 
 ## Finding elements in XML
 
