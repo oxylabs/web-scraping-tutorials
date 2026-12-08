@@ -58,7 +58,7 @@ Every repository has working code you can clone and run.
 | [Puppeteer Tutorial](https://github.com/oxylabs/puppeteer-tutorial) | Headless Chrome with Node.js |
 | [Scraping Dynamic JavaScript/Ajax Websites With Beautiful Soup](https://github.com/oxylabs/Scraping-Dynamic-JavaScript-Ajax-Websites-With-BeautifulSoup) | Getting at data loaded after page load |
 | [Crawlee Web Scraping Tutorial](https://github.com/oxylabs/crawlee-web-scraping-tutorial) | Crawling with Crawlee |
-| [Bypass CAPTCHA With Puppeteer](https://github.com/oxylabs/bypass-captcha-puppeteer) | Why CAPTCHAs appear and how to stop triggering them |
+| [Handle CAPTCHA With Puppeteer](https://github.com/oxylabs/handle-captcha-puppeteer) | Why CAPTCHAs appear and how to stop triggering them |
 | [Handle CAPTCHA With Selenium](https://github.com/oxylabs/selenium-handle-captcha) | The same problem from Selenium |
 | [Playwright CAPTCHA](https://github.com/oxylabs/playwright-captcha) | And from Playwright |
 | [Puppeteer on AWS Lambda](https://github.com/oxylabs/puppeteer-on-aws-lambda) | Running headless Chrome serverless |
