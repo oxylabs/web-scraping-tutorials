@@ -112,8 +112,6 @@ if __name__ == '__main__':
 
 
 
-![](https://oxylabs.io/blog/images/2021/10/Books_to_scrape_image.png)
-
 #### Node.JS
 
 ```javascript
