@@ -53,7 +53,7 @@ page %>% html_elements(xpath="")
 
 
 
-![](https://oxylabs.io/blog/images/2021/12/wiki_markup.png)
+![](https://oxylabs.io/oxylabs-web/ZpBiAh5LeNNTxEdE_MjU5MmFmMTQtZWU3YS00MzI3LWI0MjItN2M1NzRlZGM3OTg0_wiki_markup.png)
 
 For above page, use the following:
 
@@ -133,7 +133,7 @@ remDr$open()
 remDr$navigate("https://books.toscrape.com/catalogue/category/books/science-fiction_16")
 ```
 
-![](https://oxylabs.io/blog/images/2021/12/book_title.png)
+![](https://oxylabs.io/oxylabs-web/ZpBiAx5LeNNTxEdF_MWNjZTBmODQtMzU4Yy00Mzk4LWE2OGYtZDQxYzAyZjczMDQ3_book_title.png)
 
 ```R
 titleElements <- remDr$findElements(using = "xpath", "//article//img")

@@ -66,8 +66,6 @@ require 'nokogiri'
 document = Nokogiri::HTML4(response.body)
 ```
 
-![](https://oxylabs.io/blog/images/2021/12/book_container.png)
-
 ```ruby
 books = []
 50.times do |i|
@@ -136,7 +134,7 @@ driver = Selenium::WebDriver.for(:chrome)
 document = Nokogiri::HTML(driver.page_source)
 ```
 
-![](https://oxylabs.io/blog/images/2021/12/quotes_to_scrape.png)
+![](https://oxylabs.io/oxylabs-web/ZpBh1x5LeNNTxEcx_NDEwYWIwMDUtMmM0MS00OTcxLWFlMGMtMTQ1YmQwNjU4Yzk5_quotes_to_scrape.png)
 
 ```ruby
 quotes = []

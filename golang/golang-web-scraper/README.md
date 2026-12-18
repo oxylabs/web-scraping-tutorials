@@ -95,7 +95,7 @@ colly.AllowedDomains("books.toscrape.com"),
 
 ### Extracting the HTML elements
 
-![](https://oxylabs.io/blog/images/2021/12/book_container-1.png)
+![](https://oxylabs.io/oxylabs-web/ZpBbgB5LeNNTxEUD_NGNkYjdmNWYtNTE4Yy00YTI0LWEzZTEtYzdjOGNjM2FiMjJm_book_container-1.png)
 
 ```go
 type Book struct {

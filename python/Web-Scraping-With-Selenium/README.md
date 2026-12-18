@@ -98,7 +98,7 @@ h1 = driver.find_element_by_xpath('//h1')
 h1 = driver.find_element_by_id('greatID')
 ```
 
-![Web Scraping With Selenium: DIY or Buy?](https://oxylabs.io/blog/images/2020/07/oxylabs-selenium-1024x560.png)
+![Web Scraping With Selenium: DIY or Buy?](https://oxylabs.io/oxylabs-web/ZpBwyx5LeNNTxEre_ODBkNWEyYzktYTVjOC00NzhiLWEyYWUtZTkzOGExOGFhNjRh_web-scraping-with-selenium-diy-or-buy.jpg)
 
 You can also use the find_elements (plural form) to return a list of elements. E.g.:
 
